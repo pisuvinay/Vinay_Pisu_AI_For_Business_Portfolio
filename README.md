@@ -8,7 +8,7 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 
 
-**Student Name:** Vinay Pisu<br>
+**Name:** Vinay Pisu<br>
 **Program:** PhD in Data Science<br>
 
 ## Portfolio Overview
